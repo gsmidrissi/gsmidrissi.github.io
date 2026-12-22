@@ -2507,3 +2507,4 @@ trustedstack.com, TS677PGY3, RESELLER
 adyoulike.com, 721f20f70910d379981dc19ec5da709f, RESELLER
 axonix.com, 59204, RESELLER
 bidmachine.io, 1939, DIRECT
+wortise.com, c44ddb94-ab0d-42c3-89d2-f0a20262d36a, DIRECT
